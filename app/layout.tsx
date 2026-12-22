@@ -1,8 +1,8 @@
 import "./globals.css";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-// import { ClerkProvider } from "@clerk/nextjs";
-// import { AppHeader, SignInWelcome } from "./_components";
+import { ClerkProvider } from "@clerk/nextjs";
+import { AppHeader, SignInWelcome } from "./_components";
 
 export const metadata: Metadata = {
   title: "AI Assistant",
